@@ -45,7 +45,7 @@ function createServer() {
     },
     async ({ quantidade = 10 }) => {
       const response = await fetch(
-        "https://costa-training-mcp.costa-ea.workers.dev/"
+     "https://costa-treinamento-mcp.costa-ea.workers.dev/"
       );
 
       if (!response.ok) {
