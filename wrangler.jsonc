@@ -1,0 +1,11 @@
+{
+  "name": "costa-training-mcp",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-17",
+  "kv_namespaces": [
+    {
+      "binding": "LOJA_DE_FICHAS",
+      "id": "c56d6c7303394b84a5e122f906175aba"
+    }
+  ]
+}
